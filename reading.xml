@@ -6,7 +6,50 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Fri, 27 Nov 2026 01:05:01 GMT</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:48:47 GMT</lastBuildDate>
+<item>
+<title>高利害考试一定扩大性别差距吗？</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-loviglio-rattini-stronati-2026-exam-stakes</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:loviglio-rattini-stronati-2026-exam-stakes:acfb6759304ab646b14771c0db514aed319dad25bf56233f00cec7e464c1e4b8:2026-12-01T00:48:47.688Z</guid>
+<pubDate>Tue, 01 Dec 2026 00:48:47 GMT</pubDate>
+<description>高利害考试一定扩大性别差距吗？ · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-01T00:48:47.688Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-loviglio-rattini-stronati-2026-exam-stakes&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;考试更重要，女生就一定更吃亏吗？&lt;/h3&gt;
+&lt;p&gt;一些关于高中和大学考试的研究发现，考试越关系升学，女生相对男生的表现可能越差。不过，这种现象会不会在十三四岁时就出现，还需要直接证据。Loviglio、Rattini和Stronati的2026年工作论文，利用意大利初中毕业考试的一次改革，研究了这个问题。&lt;/p&gt;
+&lt;p&gt;改革前，全国统一测试的语文、数学综合成绩，占初中毕业总分超过14%。从2017/18学年开始，学生仍必须参加测试，成绩却不再计入毕业总分。测试的直接后果变小了。这个制度变化适合用来观察，男女成绩差距是否随考试利害而改变。它也有边界：意大利的毕业分数并不正式决定高中分轨准入，不能把它当作中国高考的等量替代。&lt;/p&gt;
+&lt;p&gt;研究比较了改革前后四个学年的学生，主分析约有214万条学生记录。作者先把语文和数学分数合成，并在每个学年、年级中统一尺度。结果显示，女生的综合平均表现，在改革前后都略高于男生。更值得关注的是，这个相对优势在成绩仍计入毕业总分时，反而稍大一些，差异约为0.03至0.05个标准差。&lt;/p&gt;
+&lt;p&gt;这组数字的方向很容易读反。论文没有发现，降低考试利害会让女生相对男生明显改善；它观察到的是，高利害时期女生的小幅相对优势。这里的标准差也不是原始考分，更不是录取概率百分点。由于分数在每年内部重新标准化，我们不能仅凭这两个性别的相对位置，就判断改革让所有学生的学习水平提高还是下降。&lt;/p&gt;
+&lt;p&gt;分科看，综合结果主要来自语文。女生在语文上原本就有优势，高利害时相对优势略大；数学方面，作者没有检出类似的显著变化。因此，不能把论文说成“重要考试会提高女生数学成绩”，也不能把统计上没有检出差异，说成每个人都完全不受影响。&lt;/p&gt;
+&lt;p&gt;还有一个难点：这次改革同时伴随纸笔考试转为机考。作者于是查看同样转为机考、考试利害却没有改变的十年级，又查看两方面都没有变化的五年级，并使用外部监考样本和同一学生跨年级的数据作检验。主要方向保留下来，但两个其他年级的男女差距也有小幅变化。这说明，要把全部变化归给考试利害，仍需额外假设，例如机考对不同年龄学生的影响是否相近。&lt;/p&gt;
+&lt;p&gt;作者据此认为，一些较高教育阶段出现的女生相对损失，在这项意大利初中考试里没有出现。这提醒我们，讨论考试压力时，应说清学生年龄、科目、计分规则和施测方式。研究没有直接测量焦虑，也没有证明差异究竟从几岁开始形成。它提供的是一个有明确范围的结果，而不是给男女贴上固定的“抗压能力”标签。&lt;/p&gt;
+&lt;p&gt;对高考研究而言，可以继续比较不同年龄和不同科目中的权重变化，同时检查改革前的趋势以及缺考、流失情况。这些还需要本土证据。本文最有用的地方，是让“考试重要就一定让女生吃亏”成为可以检验的问题，而不是预先接受的结论。&lt;/p&gt;
+&lt;p&gt;本文依据机构工作稿全文，含主表及附录。&lt;a href=&quot;https://amsacta.unibo.it/id/eprint/8960/1/WP1223.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;完整工作论文&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;降低考试利害，未必缩小女生的相对劣势&lt;/h3&gt;
+&lt;p&gt;Annalisa Loviglio、Veronica Rattini、Federico Stronati（2026），*Do High-Stakes Exams Widen Gender Gaps in Early Adolescence? Evidence from a Middle-School Exit Exam Reform*，University of Bologna，Quaderni–Working Paper DSE 1223，DOI：10.6092/unibo/amsacta/8960。&lt;/p&gt;
+&lt;p&gt;本次读完机构公开工作稿全部26个PDF物理页：第1页为封面，PDF2–25对应稿内1–24页，第26页为许可说明。主文至稿内16页，参考文献17–18页，主表图19–22页，附录23–24页。已核表1–3、A1，图1、A1及式1–3。它是工作论文，不冒称正式期刊版；未取得微观数据或代码。既有机构首次入库日2026-05-13保持不变。&lt;/p&gt;
+&lt;h4&gt;问题与制度&lt;/h4&gt;
+&lt;p&gt;论文研究意大利13–14岁学生的八年级毕业考试。2016/17学年及以前，全国INVALSI语文、数学测试综合项占毕业分数超过14%；2017/18起，该测试不再计入毕业成绩，但参加测试仍是进入毕业考试的要求。改革降低成绩的直接后果，没有取消测试或变成自愿参赛（稿内9–11页）。高中分轨准入也不正式由毕业分数决定，因此其利害程度不能等同中国高考。&lt;/p&gt;
+&lt;p&gt;改革同期八年级由纸笔转为机考，十年级也同步转为机考，五年级未变；其他毕业评分权重也有调整。作者将改革前视作高利害，改革后视作低利害。所谓“同一测试”指同一全国评估体系，不是跨年逐字相同试卷，亦不能忽略施测方式变化。&lt;/p&gt;
+&lt;h4&gt;数据与估计对象&lt;/h4&gt;
+&lt;p&gt;主分析覆盖2015/16至2018/19四学年，将语文、数学Rasch分数平均，再按学年和年级标准化为均值0、标准差1。它衡量相对表现，不足以直接估计两性绝对学习量变化。主表前两列N=2,143,036，加入五年级成绩后N=1,666,568；后者是可追踪子样本，不能把样本改变全部解释成控制变量的作用。跨年匹配五年级约78%，同时匹配五、十年级约67%，可能因留级、标识问题、移民、缺考或离校而缺失（11–12页）。&lt;/p&gt;
+&lt;p&gt;式1关注Female×HighStakes系数γ：高利害时期的女生减男生差距，相对低利害时期的变化。γ为正意味着女生在高利害时相对更好，不能读成取消计分提高女生表现。性别没有被随机分配，两性都经历改革；因果解释要求若无改革，男女差距趋势可比，并且没有同期改革对两性产生未处理的不同影响。学校固定效应和背景控制不能单独证明该假设。&lt;/p&gt;
+&lt;p&gt;这不是报名鼓励的ITT或参加测试者的LATE，也没有依参与概率调整的效果。估计对象是制度前后性别差距的差异；不能凭交互项判断男生或女生各自的绝对政策收益，也没有直接测量心理压力、焦虑或压力耐受这一机制。&lt;/p&gt;
+&lt;h4&gt;主结果：方向与单位&lt;/h4&gt;
+&lt;p&gt;表1（20页）标准误按学校聚类，交互项如下。&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;列与设定&lt;/th&gt;&lt;th&gt;γ（标准差）&lt;/th&gt;&lt;th&gt;标准误&lt;/th&gt;&lt;th&gt;N&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;1，无控制、无学校固定效应&lt;/td&gt;&lt;td&gt;0.046&lt;/td&gt;&lt;td&gt;0.003&lt;/td&gt;&lt;td&gt;2,143,036&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;2，背景控制和学校固定效应&lt;/td&gt;&lt;td&gt;0.048&lt;/td&gt;&lt;td&gt;0.003&lt;/td&gt;&lt;td&gt;2,143,036&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;3，再控制五年级成绩&lt;/td&gt;&lt;td&gt;0.028&lt;/td&gt;&lt;td&gt;0.003&lt;/td&gt;&lt;td&gt;1,666,568&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;三列均标p&amp;lt;0.01。差异小但估计精确，不是提高4.6个百分点或4.6个原始分。图1显示女生综合平均分在改革前后均高于男生；图注报告2017年男女−0.057与0.059，2018年−0.027与0.029，2019年−0.040与0.043。全国逐年标准化后两条曲线的变化不能解释为全国平均水平升降。&lt;/p&gt;
+&lt;p&gt;分科表3（22页）更能说明综合指标的来源。语文交互项三列为0.082（SE 0.003）、0.083（0.003）、0.057（0.002），均显著；数学为−0.000（0.003）、0.001（0.003）、−0.004（0.003），均不显著。控制五年级分科成绩的样本分别为1,718,107、1,733,513。综合上的小幅相对优势主要来自语文，不能写成高利害显著提高女生数学表现。数学未检出效应不等于已证明精确为零。&lt;/p&gt;
+&lt;h4&gt;稳健性也有自己的假设&lt;/h4&gt;
+&lt;p&gt;表2第1列外部监考子样本N=114,245，交互项0.032、SE 0.012，按表标p&amp;lt;0.01。这减轻作弊或校内操纵解释，但不能保证所有测量问题消失。&lt;/p&gt;
+&lt;p&gt;十年级安慰剂第2列同样发生机考转换，却没有毕业计分变化，Female×PreReform为0.025（SE 0.005，N=1,727,633）。五年级第3列既无利害也无机考变化，交互项为−0.021（0.002，N=3,638,297）。两项均显著，故不能说安慰剂全部为零。作者认为量级较小、不改变主要方向；我们的判断是，它们提醒同期性别差距也会变化。用十年级结果校正八年级，还须假定机考转换对不同年龄的性别效应可比。&lt;/p&gt;
+&lt;p&gt;作者脚注32以0.05减约0.02得到约0.03标准差，是条件性粗略调整，不是单独报告完整标准误的净效应估计，不可将不同列任意相减。&lt;/p&gt;
+&lt;p&gt;同人跨年级分析只取改革前八年级学生，追踪677,460人约占相关人口65%，共有2,032,380个学生—年级观测。表2第4、5列交互项均0.065，SE为0.003和0.002，第5列含学生固定效应，表注使用异方差稳健标准误，不能称学校聚类。此处0.065不是新增加的学生人数或与主表相同的比较：年级与利害状态相连，个体固定效应不能消除随年龄变化的性别发展差异。&lt;/p&gt;
+&lt;h4&gt;附录与局限&lt;/h4&gt;
+&lt;p&gt;表A1扩大到2015–2022、排除2020停考，前两列N=3,717,584，加入五年级成绩后N=2,804,499；交互项0.035、0.032、0.025，SE均0.002。方向与主表一致。图A1明确2020无考试，不能把连线当作该年观测。扩展样本包含疫情时期，并不比窄窗口天然更有因果说服力。&lt;/p&gt;
+&lt;p&gt;作者认为，意大利初中阶段未出现一些较高教育阶段研究中的女生相对损失，提示压力反应可能随教育阶段变化。我们的判断是，这一年龄和制度边界有价值，但论文没有追踪同一制度下不同年龄的随机压力，也没有识别差异究竟何时、为何产生。它不能证明先天原因、统一的生命周期规律或提高所有考试利害均无害。&lt;/p&gt;
+&lt;p&gt;与此前已读竞争综述衔接，本篇提供的是特定改革中的真实考试证据，强化了分别考察年龄、科目、激励和施测条件的必要。用于中国研究时，可检验较低年龄段、语文数学及考试权重变化，但数值不能直接移植。本项目下一步可报告男女差距改革前趋势、缺失选择、施测方式的年龄异质性及心理机制；这些是待检验设想。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;稿内页码／PDF页&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;制度、改革同期变化&lt;/td&gt;&lt;td&gt;9–11／10–12&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数据、匹配率、式1&lt;/td&gt;&lt;td&gt;11–12／12–13&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;主结果和时间图&lt;/td&gt;&lt;td&gt;19–20／20–21，图1、表1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;三类稳健性及假设&lt;/td&gt;&lt;td&gt;13–15／14–16；21／22，表2&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;语文、数学&lt;/td&gt;&lt;td&gt;15／16；22／23，表3&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;扩展样本与2020缺测&lt;/td&gt;&lt;td&gt;23–24／24–25，表A1、图A1&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;&lt;a href=&quot;https://amsacta.unibo.it/id/eprint/8960&quot; rel=&quot;noopener noreferrer&quot;&gt;机构书目&lt;/a&gt; · &lt;a href=&quot;https://amsacta.unibo.it/id/eprint/8960/1/WP1223.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;机构完整工作稿&lt;/a&gt;&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>高考分数与综合招生能识别哪些后续发展潜力</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-he-bao-2026-gaokao-validity</link>
