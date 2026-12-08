@@ -6,7 +6,54 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 02:20:13 GMT</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 01:31:55 GMT</lastBuildDate>
+<item>
+<title>录取不确定性、家庭投入与高等教育机会的均衡模型</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-qin-tang-2026-admission-uncertainty</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:qin-tang-2026-admission-uncertainty:866a9c8b3cdce3090bd954adda7d1efa3bb25aa2761cb8043d9a917e1ad4d6b9:2026-12-08T01:31:55.882Z</guid>
+<pubDate>Tue, 08 Dec 2026 01:31:55 GMT</pubDate>
+<description>录取不确定性、家庭投入与高等教育机会的均衡模型 · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-08T01:31:55.882Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-qin-tang-2026-admission-uncertainty&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;新增500个名额，为何未必多录取500人？&lt;/h3&gt;
+&lt;p&gt;一所新大学招满500人，整个一本市场就多录取500人了吗？如果其中很多人原本就能进入其他一本学校，新学校带来的首先是去向变化。招生名额、净新增录取人数和学生得到的好处，需要分别计算。&lt;/p&gt;
+&lt;p&gt;Lei Qin和Xiwen Tang在2026年的一份工作稿中研究了这类问题。论文有70页，含模型、结果和附录，尚未经过同行评审。作者没有跟踪一批真实考生，而是根据省级成绩分布、收入资料和大学信息，构造了完全模拟的学生群体。下面的发现都发生在这套模型中。&lt;/p&gt;
+&lt;p&gt;这些虚拟考生先决定考前投入，再选择学校。能力越高，取得某个分数所需的投入越少；家庭收入约束了能花多少钱。考生参考上年录取线形成自己的录取概率判断，据此选择目标分数。考后，他们从模型允许申请的学校里挑出有限名单，再按个人偏好排序。录取按分数高低依次处理，有名额的学校接收申请者。&lt;/p&gt;
+&lt;p&gt;模型还会按申请需求调整学校的“指导线”，一直算到不再变化。作者明确说明，这属于求解办法。现实中的大学咨询信息未必人人都知道，也不是这样反复调整的硬申请门槛，因此不能拿计算过程当作真实招生流程。&lt;/p&gt;
+&lt;p&gt;在这个框架里，作者给北京、河北、河南、湖北、广东的理科市场，各增加一所有500席的本地211学校，同时固定考生的分数和既有投入。五所模拟新校都招满了，北京、河北、广东的一本分配总量却没有增加，主要是原本已有一本去向的人换到了新校。河南和湖北净增加的分配量分别约为92人和109人，仍明显少于500。&lt;/p&gt;
+&lt;p&gt;为什么模型里会有原本符合一本条件，却没有一本分配的人？因为志愿长度有限，名单可能没有包含作者设置的、容量无限的代表性一本学校。新学校加入后，一些类型得到了新的可选项。这解释了模拟结果中的净增，不能据此概括现实考生未被录取的原因。&lt;/p&gt;
+&lt;p&gt;去向变化也可能产生好处。作者给学校特征和个人偏好赋值，用新旧就读价值之差衡量收益。结果显示，五个市场的总价值都上升了，但这项价值虽然用人民币表示，并非真实工资、现金补贴或家庭实际收入。表里的平均值还以全部模拟考生为分母，不是新校500名入读者平均拿到多少钱。计算也没有扣除建校的财政成本，部分模拟群体的收益仍为负，所以总值上升不等于人人受益或净社会收益为正。&lt;/p&gt;
+&lt;p&gt;这套模型还把家庭条件放回分数之前。在同等潜在能力下，不同收入组仍可能取得不同分数和就读结果。不过，能力是作者设定的潜在变量，并未实际测量；收入、投入、信念和偏好的关系也受模型假定约束。它不能证明现实中收入增加多少，就会使一个孩子多考多少分。&lt;/p&gt;
+&lt;p&gt;模型的检验同样值得看。它能较好贴近总体成绩分布，但在两年都有直接录取线记录的共同样本中，直接参考上年录取线，比这个结构模型更能预测学校的相对录取排序。部分参数还可以相互抵消，得到相近的成绩分布。拟合出一条相似曲线，并不表示已经分别弄清了家庭投入、学校偏好和概率判断。&lt;/p&gt;
+&lt;p&gt;这项研究把三个环节接到了一起：家庭怎样形成分数，考生怎样组成名单，新学校怎样改变原有去向。要判断这些关系在现实中有多强，还需要把家庭条件、成绩、完整志愿和实际录取连起来验证。新增名额是否值得，也应同时看谁换到了更喜欢的学校、谁获得原本没有的机会，以及为此付出了多少公共资源。&lt;/p&gt;
+&lt;p&gt;来源：&lt;a href=&quot;https://arxiv.org/abs/2612.01013v1&quot; rel=&quot;noopener noreferrer&quot;&gt;Qin与Tang，arXiv:2612.01013v1&lt;/a&gt;。净录取变化与价值口径见PDF第28–31页表3；模型与现实指导信息的差别见第42–43页；预测基线比较见第24页。&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;家庭投入、志愿与扩招：一个录取不确定性模型能说明什么？&lt;/h3&gt;
+&lt;p&gt;Lei Qin、Xiwen Tang，*An Equilibrium Analysis on China's Higher Education Market under Admission Uncertainty*，arXiv:2612.01013v1，2026，未同行评审工作稿。&lt;a href=&quot;https://arxiv.org/abs/2612.01013v1&quot; rel=&quot;noopener noreferrer&quot;&gt;版本入口&lt;/a&gt;。本次读完PDF全部70页，含正文、参考文献与A–K附录；物理页与文内页码一致。存档首次提交为12月1日，PDF封面署12月2日，分别保留，不改写为两次发表。阅读日期为2026年12月8日。&lt;/p&gt;
+&lt;h4&gt;问题与文献位置&lt;/h4&gt;
+&lt;p&gt;高考分数既用于选拔，也可能受考前投入影响。本文将家庭投入、考试分数、志愿与集中录取放入同一结构模型，考察同等潜在能力下收入差异如何转化为就读差异，再模拟增加一所本地大学的结果。它与已读的分数预测研究相接，但证据身份不同：本文的学生群体完全模拟，参数主要由省级汇总分布约束，没有取得逐个学生的收入、成绩、志愿和录取相连的观测。&lt;/p&gt;
+&lt;h4&gt;模型怎样连接三个阶段&lt;/h4&gt;
+&lt;p&gt;考前，学生由潜在能力A、家庭收入Y和院校偏好类型S描述。基准假定三者独立，能力服从截断正态分布，普通高中选拔截取其上端。收入用GB2分布的20个等概率组近似，每个能力—收入格使用100组固定偏好抽样。能力采用均值100、尺度15的规范化刻度，不能当作本次测得的智商。&lt;/p&gt;
+&lt;p&gt;教育投入H受H≤Y约束。式E1规定分数随能力和投入变化；其逆解为H=[max{0,G−A−α₂(A/10)⁴}/(α₁+α₃√A)]²。学生比较各校的主观期望效用Y−H+vₙPₙ(G)，选择目标分数。Pₙ由与上年录取线的分差通过Logistic函数生成，不是直接调查得到的真实信念。&lt;/p&gt;
+&lt;p&gt;考后，学生只把达到模型“指导线”的学校视为可申请对象，先按vₙPₙ选有限名单，再按vₙ排序。数值实现最多6项。录取按分数高低、固定同分顺序依次处理，投向尚有名额的首个志愿。这里“到达学校的申请需求”包括名额用尽后的被拒申请，区别于仅把学校列在名单上的人数，也区别于实际录取人数。&lt;/p&gt;
+&lt;p&gt;模型随后按名额空缺或超额需求调整指导线，直至固定点。作者明确承认，真实招生并不存在这一连续调整过程，学校咨询分数也不是所有人均知的硬资格线。省批次控制线、模型指导线q和最终录取线g必须分开。&lt;/p&gt;
+&lt;p&gt;命题1的存在唯一性限于简化设定，含有限类型和学校、固定分数、正且可分的学生质量、既定容量和偏好及假设1–2。附录K先按分数构造分配，满额学校设q=g，未满额学校设下界，再按分数归纳唯一性。本次核读推导的构造与归纳链条，没有独立形式化验证该命题。离散数值版允许q&amp;lt;g，不能把简化结论直接套到所有计算细节。附录G报告50个市场中47个满足数值固定点容差，吉林、广西、青海理科未收敛；不是“所有市场必然收敛”。正文重点展示的五省两科均满足其数值准则。&lt;/p&gt;
+&lt;h4&gt;真实数据约束了什么&lt;/h4&gt;
+&lt;p&gt;数据来源覆盖2013–2018年，主设定为2017年考试配2016年收入、2014年高中入学率。2016–2018年一分一段数据有78,466条分数层记录，批次线851条，院校—省—年—科类最低分17,028条，排名1,100条院校—年记录；这些是汇总记录数，不是学生微观样本量。&lt;/p&gt;
+&lt;p&gt;第一步在25省两科的50个市场，以分数累积分布拟合14个参数，包括9项院校价值、3项投入技术、2项主观录取概率参数。第二步条件于这些估计求解录取。缺失收入形状、分数线和质量指标均有填补程序；附录J保留每省4所本地非211院校，其余若干层级聚合为容量无限的代表学校。主结果分别展示北京、河北、河南、湖北、广东。&lt;/p&gt;
+&lt;p&gt;图2理科分数分布RMSE为0.0132–0.0308，KS距离0.0310–0.0588，是分布拟合误差，不是学生预测准确率。图6全部匹配学校样本的录取线Spearman相关为0.472–0.770。不过，在2016与2017年均有直接观察录取线的共同样本中，历史录取线基线相关达0.8693–0.9532，模型为0.4373–0.7791；历史基线在五个理科市场均优于模型。不能把两种样本的范围拼成一个比较。&lt;/p&gt;
+&lt;p&gt;表1与表H1的“0.1%近优区间”固定其他13个参数，沿单个坐标寻找拟合误差近似不变的范围，&lt;strong&gt;不是统计置信区间&lt;/strong&gt;。附录D及第19页联合扰动显示部分成本参数可互相抵消。广东的985价值参数调低后拟合甚至改善；因此，贴近分数分布不足以保证偏好、成本和信念分别获得可靠识别。作者也据跨省录取线排序倒置而将福利比较限于省内。&lt;/p&gt;
+&lt;h4&gt;同能力收入差异与福利定义&lt;/h4&gt;
+&lt;p&gt;作者计算的就读价值B是估计院校价值加个体偏好，使用消费等价的人民币尺度，排除家庭收入和教育支出本身，不是工资、实际领取的补贴或财政净收益。没有一本CP录取的类型按可达代表学校中价值最高者核算福利，不另计为新增CP录取。&lt;/p&gt;
+&lt;p&gt;图7在模型能力A=120处，按家庭收入排序的集中指标依次为北京0.2494、河北0.2123、河南0.1847、湖北0.2600、广东0.1214。它采用按收入排序的洛伦兹曲线有符号面积，不等于按福利自身排序的普通Gini。部分收入组福利为负时指标不定义；广东A=100–117即属此类。河北文科在A=120仅0.0016，附录H说明曲线跨越平等线导致面积抵消，不能据此断言各家庭福利相同。以上都是模拟群体内的条件结果。&lt;/p&gt;
+&lt;h4&gt;增加500席改变了谁的去向&lt;/h4&gt;
+&lt;p&gt;反事实在各省分别加入一所500席、本地、非985的211学校，质量指数统一为41.648。它固定学生群体、最优分数、既有投入、原学校容量与原偏好抽样，重新求指导线、志愿与录取；不是允许家庭重新选择考前投入的长期一般均衡。&lt;/p&gt;
+&lt;p&gt;下表来自第31页表3。CV为新旧情景就读价值之差，均值分母是各省&lt;strong&gt;全体模拟考生&lt;/strong&gt;，不是入读新校的500人；人数可以为小数，因为模型使用可分的学生质量。&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;理科市场&lt;/th&gt;&lt;th&gt;模拟考生人数&lt;/th&gt;&lt;th&gt;新校录取&lt;/th&gt;&lt;th&gt;净新增一本CP分配&lt;/th&gt;&lt;th&gt;平均CV（元/考生）&lt;/th&gt;&lt;th&gt;总CV（百万元）&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;北京&lt;/td&gt;&lt;td&gt;32,302&lt;/td&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;0.00&lt;/td&gt;&lt;td&gt;1000.99&lt;/td&gt;&lt;td&gt;32.334&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;河北&lt;/td&gt;&lt;td&gt;208,124&lt;/td&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;0.00&lt;/td&gt;&lt;td&gt;167.23&lt;/td&gt;&lt;td&gt;34.804&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;河南&lt;/td&gt;&lt;td&gt;373,210&lt;/td&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;91.73&lt;/td&gt;&lt;td&gt;98.00&lt;/td&gt;&lt;td&gt;36.576&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;湖北&lt;/td&gt;&lt;td&gt;183,324&lt;/td&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;108.90&lt;/td&gt;&lt;td&gt;194.34&lt;/td&gt;&lt;td&gt;35.626&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;广东&lt;/td&gt;&lt;td&gt;341,611&lt;/td&gt;&lt;td&gt;500&lt;/td&gt;&lt;td&gt;0.00&lt;/td&gt;&lt;td&gt;108.80&lt;/td&gt;&lt;td&gt;37.166&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;新校均满额，但北京、河北、广东主要替代原一本去向，一本CP总分配量不变。河南、湖北的有限志愿名单原本可能遗漏容量无限的合成一本学校，新增学校使部分未分配者得到一本分配，净增远少于500。附录I说明受益也不均匀，湖北若干低能力节点的平均CV为负，故总量增加不代表人人受益。总量没有扣除建校及扩容的财政成本，不能用来宣称项目净社会收益为正。&lt;/p&gt;
+&lt;h4&gt;作者结论与我们的判断&lt;/h4&gt;
+&lt;p&gt;作者认为，模型展示了同等潜在能力下仍可存在收入相关就读差异，新增本地选择可通过重新分配提升总就读价值。我们的判断是，这项研究提供了把投入和匹配放在一起分析的框架，定量结论则依赖分布、技术、主观概率、院校价值尺度与志愿行为设定。本篇没有随机处理、ITT、参与者处理效应或准实验因果估计，人民币CV也不能直接跨省比较偏好福利。&lt;/p&gt;
+&lt;p&gt;对本项目，下一步应以相连的学生收入、成绩、完整志愿和实际去向数据，分别验证分数生成、信念误差与名单选择；再允许考前投入响应容量变化，比较包含财政成本的政策结果。已读Ye信息干预与Jia–Li录取线研究可提供实测行为和局部因果参照，不能拿本文模拟值替代这些估计。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;论断&lt;/th&gt;&lt;th&gt;PDF/文内页&lt;/th&gt;&lt;th&gt;定位&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;版本与模拟学生身份&lt;/td&gt;&lt;td&gt;1、3、8&lt;/td&gt;&lt;td&gt;封面、引言、分布设定&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;主观概率与投入逆解&lt;/td&gt;&lt;td&gt;7–11、49–50&lt;/td&gt;&lt;td&gt;式2.7–2.9、E1–E4&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;简化命题与证明范围&lt;/td&gt;&lt;td&gt;13、68–70&lt;/td&gt;&lt;td&gt;命题1、附录K&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;汇总数据与填补&lt;/td&gt;&lt;td&gt;13–15、67–69&lt;/td&gt;&lt;td&gt;第3节、附录J&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;参数近优区间与识别&lt;/td&gt;&lt;td&gt;16–19、47–49、58&lt;/td&gt;&lt;td&gt;表1/H1、附录D&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;分数拟合、历史预测基线&lt;/td&gt;&lt;td&gt;20、24&lt;/td&gt;&lt;td&gt;图2、图6及其下方正文&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;福利与收入排序指标&lt;/td&gt;&lt;td&gt;25–27、59–62&lt;/td&gt;&lt;td&gt;第5节、图7–8、附录H.5&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;新校和容量反事实&lt;/td&gt;&lt;td&gt;28–32、63–67&lt;/td&gt;&lt;td&gt;表2–3、图9–10、表I1&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数值收敛&lt;/td&gt;&lt;td&gt;51&lt;/td&gt;&lt;td&gt;附录G，47/50与三个未收敛市场&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;真实指导信息和模型差别&lt;/td&gt;&lt;td&gt;10、42–43&lt;/td&gt;&lt;td&gt;Remark 1、附录B.3&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;本次未取得并运行作者数据或程序，未复现结构参数估计与均衡搜索；未核实附录背景中所有被引工资及培训市场数字，因此不采用它们支持本文结论。&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>数学成绩能选出怎样的人才？强基计划破格入围的预测证据</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-ma-zheng-2026</link>
