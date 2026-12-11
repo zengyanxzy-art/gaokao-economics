@@ -6,7 +6,55 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 01:08:43 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 06:41:42 GMT</lastBuildDate>
+<item>
+<title>对录取机会的误判如何改变择校机制的福利比较？</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-kapor-neilson-zimmerman-2020-beliefs</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:kapor-neilson-zimmerman-2020-beliefs:3f69f520d3cc6c6ed58f44c9e07bc640c7e1527c742f55177b61cb6ac0172e93:2026-12-11T06:41:42.063Z</guid>
+<pubDate>Fri, 11 Dec 2026 06:41:42 GMT</pubDate>
+<description>对录取机会的误判如何改变择校机制的福利比较？ · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-11T06:41:42.063Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-kapor-neilson-zimmerman-2020-beliefs&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;志愿表里，藏着多少对录取机会的误判？&lt;/h3&gt;
+&lt;p&gt;把一所学校排在后面，可能是没那么喜欢，也可能是觉得希望太小。这两种原因会留下相似的志愿表，却对招生规则提出不同的问题。如果家庭因为误判机会而改变顺序，研究者只看最后的名单，就容易把担心落空理解为真实喜好。&lt;/p&gt;
+&lt;p&gt;Kapor、Neilson与Zimmerman研究了美国纽黑文的高中择校。作者连接2015年和2017年共3189名学生的行政记录，并调查417户家庭，询问最喜欢哪所学校，以及在不同填法下认为录取机会有多大。调查在分配后进行，包含对过去填报的回忆；这些家庭也不是随机抽出的全国样本。&lt;/p&gt;
+&lt;p&gt;作者再把申请者和名单重新抽样，运行录取规则，构造可供比较的录取概率。家庭回答与这个基准之间，平均绝对差约37个百分点。这个数字描述概率判断的距离，不是说37%的家庭填错了志愿。基准仍受研究者信息与模拟方法限制，不能假定它知道每个家庭掌握的全部消息。&lt;/p&gt;
+&lt;p&gt;差别还与志愿位置有关。对第一志愿，家庭平均偏悲观；对第二志愿，则平均偏乐观。这里问的是“第一志愿没录取时，第二志愿还能录取的机会”，并非第二所学校不附条件的录取率。把它当作普通的保底概率，会误解这项结果。&lt;/p&gt;
+&lt;p&gt;这种误判会进入志愿的解释。研究者若直接假定家庭都正确理解机会，看到某校没有被放在前面，就可能低估家庭对它的喜欢程度。有了另外询问的偏好和概率，模型才能尝试区分“没那么喜欢”与“太喜欢但怕落空”；能分开到什么程度，仍取决于模型假设。&lt;/p&gt;
+&lt;p&gt;为比较规则，作者让模型中的家庭在估计出的偏好和信念下选择，再模拟改用延迟接受制（DA）。考虑主观信念后，模型预测DA平均福利较高，增益约为每趟少走3.93英里的等价值。若不用调查、假定家庭预期正确再重新估计，预测却变成福利下降，差值约−1.80等价英里。原来对规则的判断，会随我们怎样解释同一份名单而反转。&lt;/p&gt;
+&lt;p&gt;这些数字用距离作尺子，并没有发现学生真的少走了这么远。作者把愿意承受的距离折成效用，DA的平均增益约为原情景相对外部选项福利的27%。它既不是录取率提高27%，也不是成绩提高27%。这些都是模型反事实，研究没有随机实施一次招生改革来验证同样幅度的现实收益。&lt;/p&gt;
+&lt;p&gt;换了规则，家庭也得知道怎样按新规则行动。把名单上限固定为4所时，模型预测，若所有人仍交原名单，平均收益会缩小到约0.40等价英里，95%后验区间还包含零。平均福利较高的情景里，也有人受损；新规则的理论性质不能代替对家庭理解和实际填法的观察。&lt;/p&gt;
+&lt;p&gt;对高考研究，可以先把三个问题分别问清楚：考生最想去哪，认为同一套规则下有多大机会，最后实际怎样填。随后再检验信息服务是否让判断更准、选择是否改善。中国的分数排序、院校专业与退档条件需要另行建模，本文没有提供一套可以照搬的填报顺序，也没有测出发一份资料的效果。&lt;/p&gt;
+&lt;p&gt;本文依据作者公开的2019年8月修订工作稿及配套附录，书目正式发表于2020年。具体数字与假设见同篇研究笔记。&lt;a href=&quot;https://www.aeaweb.org/articles?id=10.1257/aer.20170129&quot; rel=&quot;noopener noreferrer&quot;&gt;正式发表记录&lt;/a&gt; · &lt;a href=&quot;https://www.christopher-neilson.com/work/het-beliefs-NHPS/&quot; rel=&quot;noopener noreferrer&quot;&gt;作者研究页及全文&lt;/a&gt;。&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;录取信念怎样改变择校机制的福利比较？&lt;/h3&gt;
+&lt;p&gt;一份志愿表同时反映家庭想去哪所学校，以及他们认为自己有多大机会进去。Kapor、Neilson与Zimmerman用美国纽黑文高中择校材料发现，区分这两件事会改变对分配规则的评价：考虑调查中的主观录取信念后，模型预测转向延迟接受制（DA）提高平均福利；忽略调查、直接假设预期正确再估计，模型却预测福利下降。这里比较的是结构模型的反事实结果，没有实施一次随机分配的招生改革。&lt;/p&gt;
+&lt;p&gt;书目对应 *Heterogeneous Beliefs and School Choice Mechanisms*，American Economic Review 110(5)，2020，1274–1315，DOI 10.1257/aer.20170129。本次实际读的是作者主页提供、封面标为2019年8月修订的NBER 25096工作稿，全文52物理页，正文印刷1–50页，另读同页所链60物理页配套附录。下文数字与页码均据这份稿件，不借用2020年期刊页码。&lt;/p&gt;
+&lt;h4&gt;调查测到什么&lt;/h4&gt;
+&lt;p&gt;研究连接2015与2017两届升入九年级的行政记录，合计3189名学生，以及417户调查，分别为120户、297户。可选学校共12所，含10所公校和2所特许学校；不参加或不接受分配仍有外部选项。两年约66%参加择校，调查样本约76%参加，后者还较多覆盖低社会经济地位、拉美裔和英语学习者。本文不是全美家庭的代表性调查。&lt;/p&gt;
+&lt;p&gt;2015年规则优先比较既定优先级，再比较志愿位置；2017年Boston规则先比较志愿位置，再比较优先级。两种规则都可能使家庭有动机调整真实偏好顺序。优先级大多相同，因此用同一批申请模拟两种算法时，只有约1.18%的分配不同；不能把两年比较直接称为一次强烈的机制改革实验。&lt;/p&gt;
+&lt;p&gt;家庭回答的第二志愿概率，条件是第一志愿未录取。作者按每10个百分点一档询问，并将这些主观概率与200次申请者及名单重抽样、重新运行录取算法得到的理性预期基准（RatEx）比较。该基准依赖研究者的信息和重抽样方式，家庭可能掌握模型未观察到的信息；“误判”是相对这一基准而言。&lt;/p&gt;
+&lt;p&gt;图2的1159项概率观测显示，平均有符号误差为7.78个百分点，平均绝对误差为37.21个百分点。前者允许高估与低估抵消，后者才描述偏离程度。图3进一步显示，第一志愿平均低估12.02个百分点，第二志愿条件概率平均高估29.86个百分点。把所有家庭概括成同一种乐观，便会遗漏位置之间的差别。&lt;/p&gt;
+&lt;p&gt;这些信念也与实际填法相关。表3B列2用164名受访者估计，主观概率系数为0.196，稳健标准误0.097；控制RatEx及若干背景后，主观概率高10个百分点，与把最喜欢学校列首位的拟合概率高约1.96个百分点相关。偏好强度、信息搜寻和报告误差仍可能共同影响两者，因此不能将其解释为一次信息干预的效果。调查参与者中约32%没有把最喜欢学校列第一；其中约48%按基准判断属于错误策略，即这种调整连录取机会也未提高。&lt;/p&gt;
+&lt;h4&gt;从行为到福利需要哪些假设&lt;/h4&gt;
+&lt;p&gt;为了分开偏好与信念，作者建立四阶段模型。家庭先获知学校偏好与参加择校的成本或收益，再决定是否参加和提交什么名单，机制随后分配，最后家庭决定是否接受名额并入学。学校固定效应、距离、家庭背景和相关偏好冲击进入效用，信念另允许个人、学校、志愿位置和优先级上的偏差；调查回答还可带测量误差。&lt;/p&gt;
+&lt;p&gt;模型假定潜在偏好与信念独立，没有内生建模家庭如何为更喜欢的学校搜寻信息。真实填报被视为给定主观信念下的最优选择，调查偏好和录取后的入学行为帮助约束效用。这些假设使作者能够模拟未观察到的规则；它们也决定了反事实可采用的范围。&lt;/p&gt;
+&lt;p&gt;福利比较还需要决定怎样度量、怎样形成新的竞争结果。作者把距离系数规范为−1，以外部选项为基准，将效用换算成每趟出行少走多少英里的等价值。这不是实际里程下降，也不是考试成绩或收入。反事实用观察到的录取门槛起步、迭代寻找均衡，没有证明所有情景都只有唯一均衡。&lt;/p&gt;
+&lt;p&gt;模型使用30万次MCMC迭代，舍弃前半。以下区间是参数和模型条件下的95%后验可信区间，不是随机改革的实验置信区间，也不涵盖全部模型设定不确定性。&lt;/p&gt;
+&lt;h4&gt;表7的排序反转&lt;/h4&gt;
+&lt;p&gt;表7A1平均两届学生的距离等价福利。表中“正确预期”保留原机制，纠正信念后重新选择；DA情景则改用可按真实偏好排序的延迟接受制，并允许完整名单。&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;情景或差值&lt;/th&gt;&lt;th&gt;后验均值，等价英里/趟&lt;/th&gt;&lt;th&gt;95%后验可信区间&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;原机制、原信念&lt;/td&gt;&lt;td&gt;14.420&lt;/td&gt;&lt;td&gt;[5.877, 30.995]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;原机制、正确预期&lt;/td&gt;&lt;td&gt;18.898&lt;/td&gt;&lt;td&gt;[8.863, 38.241]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;DA&lt;/td&gt;&lt;td&gt;18.346&lt;/td&gt;&lt;td&gt;[8.166, 37.635]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;正确预期减原情景&lt;/td&gt;&lt;td&gt;4.478&lt;/td&gt;&lt;td&gt;[2.395, 9.046]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;DA减原情景&lt;/td&gt;&lt;td&gt;3.926&lt;/td&gt;&lt;td&gt;[2.283, 7.607]&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;不用调查、假定正确预期后重估的DA差值&lt;/td&gt;&lt;td&gt;−1.801&lt;/td&gt;&lt;td&gt;[−6.165, −0.542]&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;因此，反转发生在对原有志愿行为的解释中。若家庭没有列出某校，可能是并不喜欢，也可能是误以为没有机会。把后一个原因全部吸收到偏好，便可能对规则作出不同评价。DA增益3.926除以基准14.420约为27.2%；分母是相对外部选项的模型福利，不能改写成全体教育福利增长同样比例。&lt;/p&gt;
+&lt;p&gt;改革后的填法也影响预测收益。表7C把名单上限固定为4所：所有人按真实偏好填时，平均增益3.455；若所有人仍交原名单，增益仅0.398，区间[−0.363, 1.506]包含零。这说明规则的激励性质与家庭是否理解、是否调整行为，需要分别考察。图7的模型还预测约40%家庭受益、30%不变，其余受损，平均改善并不保证人人改善。&lt;/p&gt;
+&lt;p&gt;表7A2中，高SES减低SES的DA增益差为−0.929，区间[−2.224, 0.027]包含零，不能声称已经确定弱势家庭获益更多。SES按居住人口普查区贫困率分组，高SES为最低贫困率五分位，不是家庭收入的直接测量。&lt;/p&gt;
+&lt;h4&gt;附录、版本与采用范围&lt;/h4&gt;
+&lt;p&gt;配套附录A10、A11按年份重做比较，DA增益均值分别3.941、3.910；不用调查重估的差值分别−1.653、−1.950，方向与主表一致。另一种不内生处理入学决定的模型将福利水平降到2.840，DA增益0.909；排序类似而尺度明显改变，提醒我们不能脱离模型比较绝对数字。&lt;/p&gt;
+&lt;p&gt;收敛诊断也要分别读。附录A15的部分信念方差参数PSRF达到3.890，A19的部分信念均值参数达到3.637；这些值明显远离1。作者在B.9将优先级相关参数的问题联系到有兄弟姐妹优先资格的小样本，并指出核心福利差值的诊断接近1，如A23为0.996与1.007。我们保留这一差别，不把福利诊断良好写成所有信念参数都精确稳定，也没有重新运行估计。&lt;/p&gt;
+&lt;p&gt;调查在分配后进行，涉及对填报的回忆与事后认识；约72%正确回忆首列学校。附录E还报告，2017年程序错误使62户未参与择校家庭漏答信念题，后来补访得到20户。现场说明里同时出现幼儿园套语与八年级抽样、九年级招生的描述；本文采用正文明确的高中研究样本，保留附录措辞冲突，不据其重建出一个更大的分析样本。&lt;/p&gt;
+&lt;p&gt;作者页面与下载文件的版本身份也需分开。主页将研究归在2020年，但实际PDF封面是2019年8月；配套附录没有独立修订日期，A10/A11均值与主表两年平均相符，据其作为该主页的配套材料使用。正文图5附近称后验均值，图5与图6图注却称后验分布中位数；本笔记用表7明确区分的均值与区间，不从曲线读取精确均值。正式期刊PDF入口要求登录，本次未核逐字版本差异。&lt;/p&gt;
+&lt;p&gt;作者认为，主观信念数据对选择福利更好的机制很重要，并讨论信息改进与规则简化。我们的判断是，这篇研究有力地提示了从名单反推偏好的风险，但没有给出中国高考改革的实测收益，没有信息干预的ITT或参与者效果，也没有证明发一份资料就能实现“完全正确预期”。附录D把距离等价福利扩算到整个K–12学生群体及货币值，需要额外外推，本笔记不据此报告政策节约金额。&lt;/p&gt;
+&lt;p&gt;对中国高考研究，本文最可转用的是测量安排：在实际填报前分别记录最喜欢的院校专业、给定位置和退档条件下的主观概率、规则理解与可用外部选项，再连接实际名单和结果。随后检验信息能否改变信念及填法，并保留未参加、未录取和最终未入学者。这是本项目的待检验设想，不能由纽黑文的模型结果直接保证。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;p&gt;主稿印刷页码从物理第3页起，印刷页加2即物理页。附录按分节另起页，以下同时列物理页。&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;位置&lt;/th&gt;&lt;th&gt;证据身份&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;版本与作者&lt;/td&gt;&lt;td&gt;主稿物理1–2&lt;/td&gt;&lt;td&gt;2019年8月修订作者公开稿&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;机制、样本与调查&lt;/td&gt;&lt;td&gt;主稿7–13，表1–2&lt;/td&gt;&lt;td&gt;行政记录及非随机家长调查&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;概率误差与位置差别&lt;/td&gt;&lt;td&gt;主稿17–18，图2–3&lt;/td&gt;&lt;td&gt;相对重抽样基准的调查描述&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;信念与填报关联&lt;/td&gt;&lt;td&gt;主稿21，表3B列2；25，表5&lt;/td&gt;&lt;td&gt;条件关联，不是干预效果&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;四阶段模型、信念与估计&lt;/td&gt;&lt;td&gt;主稿26–35&lt;/td&gt;&lt;td&gt;独立、分布及最优填报等假设&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;福利水平与反事实差值&lt;/td&gt;&lt;td&gt;主稿40，表7A–D&lt;/td&gt;&lt;td&gt;结构模型后验比较&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;名单长度、误差缩减、得失&lt;/td&gt;&lt;td&gt;主稿42–45，图5–7&lt;/td&gt;&lt;td&gt;模型预测；图5/6均值与中位数措辞冲突&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;逐年结果、另一模型&lt;/td&gt;&lt;td&gt;附录物理10–12、45–50&lt;/td&gt;&lt;td&gt;A10–A12及C节，稳健性检查&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;信念参数与福利诊断&lt;/td&gt;&lt;td&gt;附录物理27–37、44&lt;/td&gt;&lt;td&gt;A15–A25及B.9，不等于数据复现&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;调查实施与漏问补访&lt;/td&gt;&lt;td&gt;附录物理52–60，E节1–9&lt;/td&gt;&lt;td&gt;现场记录；部分对象措辞冲突&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;&lt;a href=&quot;https://www.aeaweb.org/articles?id=10.1257/aer.20170129&quot; rel=&quot;noopener noreferrer&quot;&gt;正式发表记录&lt;/a&gt; · &lt;a href=&quot;https://www.christopher-neilson.com/work/het-beliefs-NHPS/&quot; rel=&quot;noopener noreferrer&quot;&gt;作者研究页&lt;/a&gt; · &lt;a href=&quot;https://www.christopher-neilson.com/work/documents/KNZ_1920.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;本次52页作者稿&lt;/a&gt; · &lt;a href=&quot;https://www.christopher-neilson.com/work/documents/KNZ_Appendix.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;配套附录&lt;/a&gt;。阅读与核查日期为2026年12月11日。&lt;/p&gt;</content:encoded>
+</item>
 <item>
 <title>大学生如何理解运气、努力与成功？</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-tang-2026-luck-beliefs</link>
