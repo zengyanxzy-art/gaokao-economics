@@ -6,7 +6,54 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 01:06:45 GMT</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 01:04:34 GMT</lastBuildDate>
+<item>
+<title>计分方式及选考群体对学生选科成绩的影响</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-cui-yin-li-lv-2018-scoring</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:cui-yin-li-lv-2018-scoring:46c9a8af4106b915ee944738fe488b9cfb789838af5e7f031ecfe6e59db7d563:2026-12-22T01:04:34.296Z</guid>
+<pubDate>Tue, 22 Dec 2026 01:04:34 GMT</pubDate>
+<description>计分方式及选考群体对学生选科成绩的影响 · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-22T01:04:34.296Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-cui-yin-li-lv-2018-scoring&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;答卷没变，为什么换一批同考者，分数就变了？&lt;/h3&gt;
+&lt;p&gt;考试分数看上去是一个人的表现。但在按群体排名或分布转换成绩时，同一张答卷，放到不同群体里，最后的分数可能不同。崔伟等2018年的一篇论文，专门用模拟研究了这个问题。它提醒我们，讨论“考了多少分”，还要问按什么规则算、和谁一起算。&lt;/p&gt;
+&lt;p&gt;作者用北京市某区初二期末考试的数据，剔除缺考者后有4253人。他们先按语文、数学、英语的综合成绩排序，再构造两个平均水平不同的群体。另选30名学生，分别放入两个群体，把物理当作选考科目。这样，观察的还是这30个人，原始成绩没有变，变化的是参照群体和计分方法。&lt;/p&gt;
+&lt;p&gt;在各群体内部计算标准分时，这30人在高综合成绩组的转换分平均为464.33，换到低综合成绩组为561.48。按论文模拟的浙江历史等级规则，两种场景均值是72.75和81.75；按上海规则则是53.40和59.20。浙江那套操作剔除了6名物理不及格者，因此只有24人，不能把各行人数视为完全一样。&lt;/p&gt;
+&lt;p&gt;这些数值不能读成“进一个更强的班，知识就少了这么多”，也不是说今天高考可以这样加减分。学生的答卷没有改变，分数变化来自参照群体。相对位置计分能让不同群体的分布接近，却不一定保留群体之间原有的成绩差异。&lt;/p&gt;
+&lt;p&gt;作者还比较了一种调整标准分的方法，希望利用共同参加的语数外成绩，帮助校准选考群体。结果方向相反：同一批学生在高综合成绩组的调整分平均为523.60，在低组为496.33。但反过来变化，不等于彻底解决问题。论文自己也承认，调整后同人分数仍受群体影响，而且依赖统考和选考成绩相关较高等条件。&lt;/p&gt;
+&lt;p&gt;从这里到学生真的改变选科，还隔着一步。假如人们只追求更高的换算成绩，不同规则可能给出避开或追随高分群体的激励。但论文没有追踪真实高考生怎样选科，更没有测量他们后来录取到哪里。兴趣、专业要求、师资和家庭条件都可能参与选择，不能用一次模拟替所有人预测行为。&lt;/p&gt;
+&lt;p&gt;这篇短文也有需要保留的技术限制。两个大组共同包含这30人，彼此未必独立；部分表格的标准差和标准误标注对不上。抽样如何避免重复、调整时固定哪个参照总体，也没有足够资料让人完整复核。因而可以清楚看到分数对群体的敏感性，却不宜把显著性或分差包装成全国政策效果。&lt;/p&gt;
+&lt;p&gt;作者提出，不同阶段可以采用不同的成绩报告和录取方式。这些建议值得讨论，但本文没有检验哪种方式最公平，也没有证明高校自己赋权就一定能选出更合适的人。更稳妥的下一步，是先把规则要保留什么说清：衡量相对位置，还是保持不同群体之间可比较的表现？随后再检验真实选择和录取后果。&lt;/p&gt;
+&lt;p&gt;这也接上此前关于备考机会的讨论。资源会影响学到什么，计分又可能改变这些表现怎样进入选拔。两者需要分别研究，再连接起来。只看到一个最后总分，还不足以理解它背后的学习条件、参照群体和制度安排。&lt;/p&gt;
+&lt;p&gt;本文依据&lt;a href=&quot;https://aic-fe.bnu.edu.cn/docs/20181024171902648081.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;崔伟等的正式论文&lt;/a&gt;全文6页，涉及2018年的研究与历史模拟规则，不作当前选科策略指南。&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;原始成绩不变，为什么换个选考群体就换了分数？&lt;/h3&gt;
+&lt;p&gt;崔伟、殷乐、李晓庆、吕啸（2018），《计分方式及选考群体对学生选科成绩的影响》，《教育测量与评价》2018年第3期，57—62页，DOI：10.16518/j.cnki.emae.2018.03.010。&lt;a href=&quot;https://aic-fe.bnu.edu.cn/cgzs/xzwz/126215.html&quot; rel=&quot;noopener noreferrer&quot;&gt;北师大机构书目&lt;/a&gt;，&lt;a href=&quot;https://aic-fe.bnu.edu.cn/docs/20181024171902648081.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;机构公开正式PDF&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;本次读完6页正式刊本，物理1—6页对应印刷57—62页，逐页核对8张表、抽样流程和计分公式，无图。采用首页2018年3月刊期，不把机构文件上传时间当发表日。机构书目页的题名、作者和DOI相合，但关键词和摘要误配为原电池教学，不能采用该网页摘要解释本研究。&lt;/p&gt;
+&lt;h4&gt;问题及证据身份&lt;/h4&gt;
+&lt;p&gt;作者关心选科以后，不同人群参加同一学科考试，怎样影响转换分的可比性。本文把现实考试数据放进构造的群体，比较固定学生在不同参照群体中的换算结果。它不是新高考真实选科行为研究，也不是一项给考生随机安排规则的干预。&lt;/p&gt;
+&lt;p&gt;与此前高考英语概念框架相比，这篇提供更具体的计分敏感性例子：最终用于选拔的分数，不仅取决于原始作答，也可能取决于参照群体。它没有测量家庭备考资源、真实考生反应或高考录取后果，不能用来补齐前文未识别的政策效果。&lt;/p&gt;
+&lt;h4&gt;数据与模拟分组&lt;/h4&gt;
+&lt;p&gt;印刷58页使用北京市某区初二期末考试，原有4340人，剔除缺考一门或多门后4253人，男2261、女1922、性别未知70。8个科目中英语满分70，其余100。试题区级统一命制，匿名网上阅卷；这不是高中毕业生或全国高考样本。&lt;/p&gt;
+&lt;p&gt;先将各科成绩正态化，按500＋100×Z形成标准分。作者以语文、数学、英语三科构成的综合标准分排序，从前3000人随机抽2000人为A，从后3000人随机抽2000人为B；从总体另随机抽30人为C，分别放入A和B，以物理模拟选考，名义上形成两个2030人的群体。&lt;/p&gt;
+&lt;p&gt;“高水平”“低水平”是上述分组的原文名称，宜理解为依三科综合成绩构造的相对组别，不是固定的人格或能力标签。前后3000名的候选集合重叠，作者未说明A、B是否排除共同个案，C与A、B若原已重叠如何处理亦未交代。正文没有随机种子、重复抽样次数、个体数据或代码，不能把两个2030简单当4060个独立学生。&lt;/p&gt;
+&lt;h4&gt;四套操作与不同尺度&lt;/h4&gt;
+&lt;p&gt;本文讨论三类计分，其中等级赋分分成浙江、上海两套历史规则，形成四种模拟操作。原始分和总体标准分则提供固定参照。&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;群体标准分&lt;/strong&gt;：在各自2030人的物理分布中正态化，再按500＋100×Z计算。每组中心和离散程度趋近相同，不代表两组原始学业表现相同。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;浙江等级赋分&lt;/strong&gt;：作者按当时规则先删物理低于60分者，按21档、40—100分、档差3分计算。两大组分别1932、1505人；C中6人被删，因此C的对比只有24人。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;上海等级赋分&lt;/strong&gt;：11档、40—70分、档差3分，保留全部30名C。不能将其分差与浙江分差直接比较大小。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;调整标准分&lt;/strong&gt;：物理的群体Z分数乘以统考基础分标准差，再加统考基础分均值。作者希望保留选考群体差异，前提是统考成绩能够代表有关差别。表2中三科总标准分与物理标准分相关为0.790，n=4253；其他科为0.710—0.767。相关较高并不等于满足跨科等值和对所有学生均公平的充分条件。&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;58—59页描述统考基础分也做正态化并转为标准分，但没有清楚说明此步用于校准的参照总体如何固定。若各组选取后都重新定为500、100，便不能解释表5调整分的组间均值差；可能保留总体参照，但本次没有代码或完整操作资料确认，不能替作者补成确定算法。&lt;/p&gt;
+&lt;h4&gt;主要结果：同一C组，A场景减B场景&lt;/h4&gt;
+&lt;p&gt;印刷60页表6及61页表8报告：&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;操作&lt;/th&gt;&lt;th&gt;C在A场景的均值&lt;/th&gt;&lt;th&gt;C在B场景的均值&lt;/th&gt;&lt;th&gt;A减B&lt;/th&gt;&lt;th&gt;人数&lt;/th&gt;&lt;th&gt;原文配对t；自由度&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;群体标准分&lt;/td&gt;&lt;td&gt;464.33&lt;/td&gt;&lt;td&gt;561.48&lt;/td&gt;&lt;td&gt;−97.15&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;−43.382；29&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;浙江等级赋分&lt;/td&gt;&lt;td&gt;72.75&lt;/td&gt;&lt;td&gt;81.75&lt;/td&gt;&lt;td&gt;−9.00&lt;/td&gt;&lt;td&gt;24&lt;/td&gt;&lt;td&gt;−18.838；23&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;上海等级赋分&lt;/td&gt;&lt;td&gt;53.40&lt;/td&gt;&lt;td&gt;59.20&lt;/td&gt;&lt;td&gt;−5.80&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;−7.918；29&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;调整标准分&lt;/td&gt;&lt;td&gt;523.60&lt;/td&gt;&lt;td&gt;496.33&lt;/td&gt;&lt;td&gt;＋27.27&lt;/td&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;15.963；29&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;原文各项均写p=0.000并在正文写p&amp;lt;0.001，应理解为报告精度下小于0.001，而不是零概率。来源没有直接给95%区间，且离散量标注有问题，本次不补造区间。&lt;/p&gt;
+&lt;p&gt;固定C组的原始分均值66.20、总体标准分均值513.75在两场景不变。前三种操作在A场景得到较低转换分，调整式方向相反。这是特定数据、分组及规则下的机械转换差异，不是同一学生能力改变、学习损失97分或真实高考加减97分。&lt;/p&gt;
+&lt;p&gt;表5中A、B两大组原始分均值80.62、68.30；群体标准分均值499.93、499.97，而调整标准分均值549.38、452.02。后两种方法承担的参照功能不同。调整后C的分差绝对值较小，不能单凭27.27小于97.15，就认定误差或不公平减少：两种分数的尺度及校准依据不完全相同，也没有一个外部公平基准作为真值。&lt;/p&gt;
+&lt;h4&gt;统计核查与不能自行修正的问题&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;独立性。&lt;/strong&gt; 表7用独立样本t检验比较A＋C和B＋C，但至少共同含C，A、B本身亦可能重叠。因而这些p值不能按两个互相独立的随机学生样本照单全收。表8用同一C的配对检验更符合比较结构，但其不确定性也不是对所有高考群体、所有抽样或实际政策实施的置信区间。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;离散量混标。&lt;/strong&gt; 表7“差值标准差”列，例如原始分0.418，与12.32÷29.457约0.418相合，数值形式更像均值差的标准误。表8群体标准分一行的2.239也与97.15÷43.382约2.239相合；若它是30人差值的标准差，配对t应再涉及√30，无法与所列t对应。另三行2.341、4.012、9.357则与“差值标准差除以√n形成标准误”的关系近似吻合。也就是说，同一列可能混用了标准差与标准误，不能统一本成一类或据此推算新区间。本次只检验印刷数值的关系，未复现数据。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;推断范围。&lt;/strong&gt; 未见不同抽样的稳定性、选科生成机制及跨年级跨地区敏感性。正态化处理、同分划档和重复个案等细节也不足。表3—4给出群体划界分，不能将它们当作当前各省政策线。本文是2018年规则语境，不提供2026选科或赋分指南。&lt;/p&gt;
+&lt;h4&gt;作者结论与我们的采用&lt;/h4&gt;
+&lt;p&gt;作者认为等级和群体标准分可能给学生避开高分同伴的激励，调整标准分可能产生相反激励，并建议探索阶段用标准分、升学阶段用调整式、录取阶段由高校分别赋权。作者还承认调整式没有解决等值，依赖统考与选考高相关及学生追求最高转换分的假设；现实选择也受兴趣、志向、学校和家庭影响。&lt;/p&gt;
+&lt;p&gt;我们的采用更窄：这项模拟说明，评价计分规则必须同时记录参照群体与分数含义。它并未观察学生真的“躲避”或“追随”同伴，没有估计选科人数、志愿或录取改变，更不能证明高校自行赋权提高了人才培养质量。文中把物理选考人数变化归因于计分的论述属于作者结合其他文献的解释，本文没有独立政策反事实支持。&lt;/p&gt;
+&lt;p&gt;因此无ITT、参与者因果效果或政策最优排序。对本项目，后续可先固定原始作答和外部参照，明确不同规则要保持的可比性，再用实际选科、学校供给和专业要求检验行为反应；对调整式须先把校准参照与算法说清。这里的“模拟结果—可能激励—实际行为—录取与培养”是四层不同证据，不能一步跳过。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;印刷页／物理页&lt;/th&gt;&lt;th&gt;证据身份&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;版本、题名作者DOI&lt;/td&gt;&lt;td&gt;57／1&lt;/td&gt;&lt;td&gt;正式2018年3月刊本&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;4253人、分组与历史规则&lt;/td&gt;&lt;td&gt;58—59／2—3，表1—4&lt;/td&gt;&lt;td&gt;初二数据构造群体；非真实选科&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;两组与固定C的均值&lt;/td&gt;&lt;td&gt;60／4，表5—6&lt;/td&gt;&lt;td&gt;分数转换描述&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;两种检验及离散量问题&lt;/td&gt;&lt;td&gt;60—61／4—5，表7—8&lt;/td&gt;&lt;td&gt;原文统计，保留标注冲突&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;行为解释、分阶段建议&lt;/td&gt;&lt;td&gt;61—62／5—6&lt;/td&gt;&lt;td&gt;条件假设及规范建议，未评估实施&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;参考及英文摘要&lt;/td&gt;&lt;td&gt;62／6&lt;/td&gt;&lt;td&gt;已核列表，不称逐篇读过&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;</content:encoded>
+</item>
 <item>
 <title>高考英语、家庭备考资源与教育不平等</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-wen-lee-gao-2026-gaokao-english</link>
