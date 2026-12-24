@@ -6,7 +6,56 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Tue, 22 Dec 2026 01:04:34 GMT</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 01:00:49 GMT</lastBuildDate>
+<item>
+<title>晚清捐官、政治取向与辛亥革命</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-yan-wei-2017-sale-of-offices</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:yan-wei-2017-sale-of-offices:7dbb96145ab28150c7a8d24c248efd634dab3e9fc9bd1890d6116535891ffccb:2026-12-24T01:00:49.631Z</guid>
+<pubDate>Thu, 24 Dec 2026 01:00:49 GMT</pubDate>
+<description>晚清捐官、政治取向与辛亥革命 · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-24T01:00:49.631Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-yan-wei-2017-sale-of-offices&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;花钱入仕的人，为什么可能支持政治变革？&lt;/h3&gt;
+&lt;p&gt;既然通过捐纳获得了官位或身份，为什么还可能支持改变原有制度？燕红忠与卫辛2017年的论文，从这个问题出发，考察晚清捐官与辛亥革命的关系。文章提供了一种历史解释，也提醒我们，进入体制的途径与进入之后的政治选择，未必是简单的一条直线。&lt;/p&gt;
+&lt;p&gt;作者认为，一些捐纳者有商业背景、接触洋务和新式教育，希望借助政治参与维护自身利益。他们既可能在任职地区发挥作用，也可能与家乡士绅、团体保持联系。文章列举了有关官员的活动，帮助读者理解这种可能性。但这些事例不能代表所有捐纳官员，更不是对每个人态度的统一测量。&lt;/p&gt;
+&lt;p&gt;研究最有意思的安排，是把任职地和籍贯地分开。一个人在外地做官，家乡的亲族和社会联系仍可能存在。因此，只看当地有多少捐纳出身官员，可能遗漏另一种联系：有多少本地出生的人通过捐纳入仕，即使他们在别处任职。&lt;/p&gt;
+&lt;p&gt;作者使用光绪、宣统时期5194个官员档案资料，最后在262个府的层面比较。结果是一个地区在武昌起义后是否响应，而不是某位官员有没有革命思想。两种指标分别分析时都出现一些正关联；一起放进模型后，籍贯地的关联相对稳定，任职地的关系减弱。作者据此强调乡土关系和地方精英的作用。&lt;/p&gt;
+&lt;p&gt;这是一条值得继续寻找史料的线索，却还不能证明捐纳使官员转向共和。商业活动较强、教育发展较快或组织能力较好的地方，可能同时有更多捐纳者，也更容易响应革命。加入几个经济和地理指标，仍不保证这些差异都被排除了。籍贯人数也不是实测的联络网络，不能直接告诉我们谁联系了谁、何时决定支持起义。&lt;/p&gt;
+&lt;p&gt;论文还考察了革命团体、新式学校和民变。它们与捐纳以及革命响应存在一些关联，作者把它们视为可能的传递渠道。但两段有关联的回归，不能自动接成一条因果链。尤其资料的时间范围有的延伸到1911年，更需要弄清各件事情先后怎样发生。&lt;/p&gt;
+&lt;p&gt;阅读数字时也要谨慎。文中关于“捐纳增加1%”对应多大响应概率变化的正文和脚注，存在百分比与百分点的单位歧义；部分零人数怎样取对数也没有交代清楚。研究笔记保留了这些问题，没有挑一个较大的数字当成确定效果。&lt;/p&gt;
+&lt;p&gt;捐纳与科举也不能混为一谈。它是另一种取得身份和权力的渠道，通常需要经济资源；更多人由此入仕，不等于资源较少者都获得了同等机会。文章讨论的已入仕官员，也不能完整代表所有报捐者。即使某类官员的地区系数不显著，也不等于证明这一类人全部支持或反对清政府。&lt;/p&gt;
+&lt;p&gt;这篇论文值得带走的问题是：社会流动以后，人怎样与原有关系、家乡和政治环境互动？如果能进一步连接具体任命、在任时间、往来关系和响应日期，再比较不同地方与不同经历，才更有机会区分这些解释。眼下，它提供的是历史地区关联和待检验的机制，不是“开放一条上升通道必然产生某种政治后果”的普遍规律。&lt;/p&gt;
+&lt;p&gt;本文依据&lt;a href=&quot;https://qks.sufe.edu.cn/j/PDFFull/A05dab0fd5-16f3-4eca-a259-b7aab6cbe562.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;燕红忠、卫辛的正式论文&lt;/a&gt;全文12页。系数、样本口径和原文单位问题见同篇研究笔记。&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;入仕途径与革命响应：任职地、籍贯地及其证据边界&lt;/h3&gt;
+&lt;p&gt;燕红忠、卫辛（2017），《晚清捐官、政治取向与辛亥革命》，《财经研究》43(10):122—133，DOI：10.16538/j.cnki.jfe.2017.10.010。&lt;a href=&quot;https://qks.sufe.edu.cn/J/CJYJ/Article/Details/A05dab0fd5-16f3-4eca-a259-b7aab6cbe562/CN&quot; rel=&quot;noopener noreferrer&quot;&gt;原刊书目&lt;/a&gt;，&lt;a href=&quot;https://qks.sufe.edu.cn/j/PDFFull/A05dab0fd5-16f3-4eca-a259-b7aab6cbe562.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;正式PDF&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;本次完整阅读12页正式刊本，物理页加121对应印刷页，视觉核对11张表和式（1）—（7），无图。采用2017年10月刊期；首页4月11日是收稿日。旧网页提示已迁移，未当正文；从同一原刊新PDF入口取得全文。原PDF有解析兼容性问题，另存仅重写页面树的阅读副本用于提取与渲染，原件与副本均留档，不补写原文内容。&lt;/p&gt;
+&lt;h4&gt;研究问题与文献位置&lt;/h4&gt;
+&lt;p&gt;作者提出，捐纳为新兴官僚进入政治体系提供途径，这些官员及其家乡精英可能参与新式教育、社会团体和革命响应。研究分别以任职地和籍贯地聚合官员信息，尝试区分地方行政作用与乡土联系。&lt;/p&gt;
+&lt;p&gt;这与科举、官员晋升和制度认同相邻，但捐纳不是考试选官，捐纳者也不等于资源匮乏的普通人。文章是历史地区关联研究，没有独立识别某位官员因捐纳而改变政治态度的因果效应。标题中的政治取向，主要由历史论述、个例和地区结果解释，并非统一调查或逐人编码的态度量表。&lt;/p&gt;
+&lt;h4&gt;史料、样本与变量&lt;/h4&gt;
+&lt;p&gt;印刷125页以《清代官员履历档案全编》中光绪、宣统时期5194个官员档案资料为基础。回归观察单位为府，表2及后续回归均为262个地区，不能将5194当作每列回归人数，更不能当作晚清全部报捐者的代表样本。124页引用的4498人、其中2674人有捐纳经历、占59.45%，来自此前2016年研究的光绪档案统计，与本篇5194口径不同，不混合计算。&lt;/p&gt;
+&lt;p&gt;结果变量为武昌起义后该府是否响应，响应记1、否则0，来自《辛亥革命历史地图》。它不是革命发生的精确时间、规模、个人参与或改革态度。表2平均响应值0.61。&lt;/p&gt;
+&lt;p&gt;捐纳指标分别为任职地和籍贯地人数的自然对数。省级任职官员被视为对全省每个府均有影响，因此任职地计数含跨府重复覆盖，与籍贯计数分母和地理含义不同。任职地进一步区分1900—1911、1900—1905和1906—1911的任命。作者以官员任职平均约三年解释为何近期更相关，但未据此建立逐年官员在任与地区响应的面板。&lt;/p&gt;
+&lt;p&gt;控制项包括1880年人口密度、通商口岸、沿海、庚子赔款、太平天国战争区及“冲繁疲难”的行政繁杂指标，部分模型加省级固定效应。机制材料包括1907年学堂与学生、1902—1911年民变、革命团体分布。正文团体资料写1894—1911，表2写1905—1911，时间范围存在报告差异。&lt;/p&gt;
+&lt;h4&gt;模型与识别&lt;/h4&gt;
+&lt;p&gt;式（1）使用Probit考察府级响应，表8—10中部分机制前段用OLS、后段用Probit。没有处理分配、工具变量、断点或可检验的政策前后对照设计。控制地理经济指标和省固定效应，有助描述条件关系，仍不能排除商业发展、地方组织能力、历史政治环境等同时影响捐纳与革命响应。&lt;/p&gt;
+&lt;p&gt;官员选择任职、迁移、史料保存与入样也可能具有选择性；省级官员跨府重复计数及相邻地区扩散，使误差独立性值得检查。论文未充分报告聚类、空间相关处理和档案抽样代表性。因此不报告ITT、参与者效果或政策净效应。&lt;/p&gt;
+&lt;h4&gt;核心结果：联合比较比单独看显著性更有用&lt;/h4&gt;
+&lt;p&gt;以下均为原刊Probit系数，括号量照录，表注称“标准差”，本文不擅自将其当作已核准的稳健标准误。原刊*&lt;strong&gt;、&lt;/strong&gt;、*分别标1%、5%、10%显著性；未直接报告置信区间。系数不是概率百分点，也不是比值比。&lt;/p&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;表及模型列&lt;/th&gt;&lt;th&gt;比较中的指标&lt;/th&gt;&lt;th&gt;系数（原括号量）&lt;/th&gt;&lt;th&gt;N&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;表3列4&lt;/td&gt;&lt;td&gt;1906—1911任职地捐纳，控制项与省固定效应&lt;/td&gt;&lt;td&gt;13.019**（5.360）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;表4列4&lt;/td&gt;&lt;td&gt;籍贯地捐纳，完整控制项与省固定效应&lt;/td&gt;&lt;td&gt;1.077***（0.248）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;表5列4&lt;/td&gt;&lt;td&gt;同时放入两地指标：籍贯地&lt;/td&gt;&lt;td&gt;1.000***（0.253）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;表5列4&lt;/td&gt;&lt;td&gt;同时放入两地指标：近期任职地&lt;/td&gt;&lt;td&gt;8.518（5.529）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;表7列4&lt;/td&gt;&lt;td&gt;籍贯地实职捐纳，兼有虚衔指标及控制项&lt;/td&gt;&lt;td&gt;0.889**（0.357）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;表7列4&lt;/td&gt;&lt;td&gt;籍贯地虚衔捐纳，同一模型&lt;/td&gt;&lt;td&gt;0.290（0.577）&lt;/td&gt;&lt;td&gt;262&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;任职地近期指标单独回归时呈正相关，加入籍贯地指标后，其不确定性相对增大，籍贯地指标仍有正关联。这与乡土联系的解释相容，但“一个显著、另一个不显著”本身不能证明两个效应显著不同，更不能确认哪个渠道在因果上更重要。原文两指标相关0.28，也不等于统计独立或证明不存在共同原因。&lt;/p&gt;
+&lt;p&gt;表6加入进士、举人和荫生等人数指标后，捐纳项仍为正；其他出身系数不显著不能写成科举、荫赐“没有影响”或这些人支持清政府。捐纳与其他出身可以交织，某种入仕途径不是互斥的个人标签。&lt;/p&gt;
+&lt;p&gt;实职项在表7联合模型中比虚衔项更稳定。作者指出其样本只含已入仕正式官员，可能遗漏大量仅报捐虚衔者；因此不能由此对全体虚衔报捐者的政治作用作否定判断。&lt;/p&gt;
+&lt;h4&gt;机制证据能支持到哪里&lt;/h4&gt;
+&lt;p&gt;表8报告捐纳与团体数量的OLS关系，以及团体与响应的Probit关系；表9对学堂、学生作类似分析；表10对民变作类似分析。它们是两段回归，不是把捐纳外生变化、机制变化与响应相连的因果中介估计。不能将不同尺度系数相乘为总效应或中介比例。&lt;/p&gt;
+&lt;p&gt;表11将这些指标一起放入模型，团体和民变仍有正关联，学校和学生指标减弱；不能据此证明新式教育只通过团体作用，或者排除了其他解释。机制变量可能彼此影响、共用未观察背景，且部分时间窗延伸至1911年，因果时序与响应事件的先后关系需要更细资料。&lt;/p&gt;
+&lt;p&gt;表1的六位官员事例使网络与政治选择具有历史可理解性，却不是对全部官员的系统态度编码。作者的“熟悉洋务—倾向共和—动员地方”的叙事，仍需要个人履历、往来、行动时序和比较史料支持，地区人数不能代替实际网络边。&lt;/p&gt;
+&lt;h4&gt;原文报告问题&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;概率单位不一致。&lt;/strong&gt; 126页正文说捐纳增加1%对应响应概率增加3.05%；脚注却写增加0.0203“个百分点”，基准概率0.6636。若严格按该百分点单位，变化相对基准约0.0306%，不是3.05%；若0.0203是概率值，则为2.03个百分点，相对变化约3.06%。这里存在约百倍的单位歧义，不能选一种替作者修复，也不沿用为政策效应。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;零计数与对数。&lt;/strong&gt; 表2籍贯捐纳、团体和民变等最小值为0，但模型写自然对数，未交代是否加1、替换或其他处理，回归仍统一262行。不能自行假设所用log变换。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;离散量表头。&lt;/strong&gt; 表2列名“方差”，二元响应均值0.61时列0.49，更接近标准差而非通常方差；其他表括号称“标准差”。需要原始输出才能确认统一口径。表中p=0.000也只表示报告精度，不能当零概率。&lt;/li&gt;&lt;li&gt;&lt;strong&gt;团体时间范围。&lt;/strong&gt; 表2与正文年份不一，未自行合并或修正。原文没有直接给各项边际效应计算点、完整区间及零计数编码，无法独立重算概率变化。&lt;/li&gt;&lt;/ul&gt;
+&lt;h4&gt;作者结论与我们的判断&lt;/h4&gt;
+&lt;p&gt;作者认为捐纳壮大了新兴官僚，并经任职治理和乡土关系推动革命，强调地方精英的政治作用。结语也承认官员政治态度转变及与地方精英互动仍需更深入史料。&lt;/p&gt;
+&lt;p&gt;我们的判断是，这篇提供了值得追踪的地区关联和机制假说，但不足以宣称捐官造成革命或其社会流动必然带来共和倾向。捐纳、科举和荫赐须分开；入仕并不等于原本弱势，更不能推出现代扩大教育机会会产生相同政治后果。&lt;/p&gt;
+&lt;p&gt;对本项目，下一步可把官员任命与在任时段、籍贯、捐纳类别、地方团体及具体响应日期联结，检查省级覆盖与空间扩散、补齐未入仕报捐者并明确计数零值处理，再寻找可信比较。以上是研究建议，本次没有取得原始数据、复现回归或逐条核查全部历史原典。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;内容&lt;/th&gt;&lt;th&gt;印刷页／物理页&lt;/th&gt;&lt;th&gt;边界&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;题名、刊期、DOI与研究问题&lt;/td&gt;&lt;td&gt;122—123／1—2&lt;/td&gt;&lt;td&gt;2017正式版&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;捐纳史与官员事例&lt;/td&gt;&lt;td&gt;124／3，表1&lt;/td&gt;&lt;td&gt;个例、转引统计，非总体效果&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;档案5194、府262及模型&lt;/td&gt;&lt;td&gt;125／4，式1、表2&lt;/td&gt;&lt;td&gt;地区聚合与编码问题&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;两地单独及联合比较&lt;/td&gt;&lt;td&gt;126—127／5—6，表3—5&lt;/td&gt;&lt;td&gt;Probit原系数，非概率；脚注单位冲突&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;其他出身及实职虚衔&lt;/td&gt;&lt;td&gt;128—129／7—8，表6—7&lt;/td&gt;&lt;td&gt;不显著非无影响，样本有选择&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;团体、教育和民变关系&lt;/td&gt;&lt;td&gt;129—131／8—10，式2—7、表8—11&lt;/td&gt;&lt;td&gt;机制线索非因果中介&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;续表、结论、参考与英文摘要&lt;/td&gt;&lt;td&gt;132—133／11—12&lt;/td&gt;&lt;td&gt;原研究及史料未全部独立复核&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;</content:encoded>
+</item>
 <item>
 <title>计分方式及选考群体对学生选科成绩的影响</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-cui-yin-li-lv-2018-scoring</link>
