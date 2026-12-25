@@ -6,7 +6,53 @@
 <description>通俗讲解与完整研究笔记，按笔记更新时间推送。</description>
 <language>zh-CN</language>
 <atom:link href="https://zengyanxzy-art.github.io/gaokao-economics/reading.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 01:00:49 GMT</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:03:40 GMT</lastBuildDate>
+<item>
+<title>择优录取共识与高等教育分层</title>
+<link>https://zengyanxzy-art.github.io/gaokao-economics/#read-bleemer-rothstein-2026-meritocratic-consensus</link>
+<guid isPermaLink="false">urn:gaokao-economics:reading:bleemer-rothstein-2026-meritocratic-consensus:bbe40facaf0d419f955c1e29ad22980cf5fedf053d8557031b036f6cfa4600d7:2026-12-25T01:03:40.409Z</guid>
+<pubDate>Fri, 25 Dec 2026 01:03:40 GMT</pubDate>
+<description>择优录取共识与高等教育分层 · 通俗讲解与完整研究笔记。</description>
+<content:encoded>&lt;p&gt;笔记更新于 2026-12-25T01:03:40.409Z。&lt;a href=&quot;https://zengyanxzy-art.github.io/gaokao-economics/#read-bleemer-rothstein-2026-meritocratic-consensus&quot;&gt;在网站阅读&lt;/a&gt;&lt;/p&gt;&lt;h2&gt;通俗讲解&lt;/h2&gt;&lt;h3&gt;按成绩录取之后，教学资源该怎样分？&lt;/h3&gt;
+&lt;p&gt;大学按成绩选择学生，常被解释为把更充分准备的人送进更好的学校。但这里其实还有另一个决定：这些学校为什么也应该花更多钱来教每个学生？挑选谁入学，与追加的教育资源给谁最有效，需要分别回答。&lt;/p&gt;
+&lt;p&gt;Bleemer与Rothstein在2026年的一篇文章中，把这两个问题拆开。他们整理美国大学长期的招生和财务资料，再评述几种支持现有资源分配方式的经济学理由。本次读的是正式期刊全文及配套附录。&lt;a href=&quot;https://www.aeaweb.org/articles?id=10.1257/jep.20251487&quot; rel=&quot;noopener noreferrer&quot;&gt;原刊页面&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;文章展示的一个变化很直观。把一批四年制大学按1993年的生源考试成绩固定排序，比较不同年份的教学支出，最高和最低成绩四分位院校的生均支出比，从1969年略高于两倍，变为1993年约两倍半、2019年约三倍。钱都换成相同购买力，因而这不只是物价上涨。与此同时，院校生源的成绩排序并没有发生同样剧烈的变化。&lt;/p&gt;
+&lt;p&gt;这些数字描述的是学校花多少钱。它们不能告诉我们，一个学生换到高支出学校后，就会多学三倍，或多挣三倍。学校招收的人本来不同，专业、同学和科研任务也不同；生均支出的分母还包含研究生及折算后的非全日制学生，未必等于本科生实际得到的教学服务。&lt;/p&gt;
+&lt;p&gt;为什么更多资源会流向高分学生？一个常见理由是：他们准备得好，更能用好小班、实验室和前沿课程。可是另一种可能也成立：基础较弱的学生更需要老师指导、辅导和学习支持，基础强的学生反而较能自主学习。究竟哪种力量更大，需要比较追加同样资源给不同学生的结果，不能只比较两组学生最后的收入。&lt;/p&gt;
+&lt;p&gt;作者回顾的研究没有为“资源必然该向高分者集中”提供有力的普遍证据。有些研究发现，准备相对较弱、但具备就读条件的学生，从更好院校和支持服务中得到的好处并不少。不过，进入更好的大学往往同时改变同伴、专业和声誉；支持项目也少有直接比较把同样的钱用于高分学生的效果。因此，这些研究还不能算出一套最优拨款方案。&lt;/p&gt;
+&lt;p&gt;另外两种理由是，顶尖人才获得一点额外培养会给社会带来特别大的收益，以及优质教育席位能激励中学生更努力。文章认为，这些想法值得检验，但目前还缺少足够证据说明其收益有多大。看到高分者专利更多，不能马上认定是大学多花的钱造成的；看到升学竞争激烈，也不能直接认定竞争带来的学习收益大于代价。&lt;/p&gt;
+&lt;p&gt;还有一个容易漏掉的变化：资源差距并非一直扩大。作者的资料显示，校际教学支出与生源分数的关系在2010年前后开始趋平，面向低分院校学生的公共助学金增加是他们提出的解释之一。这不代表资源已经均等，也不是某项资助政策净效果的估计。校内的分层还可能继续，例如热门专业设置额外门槛，荣誉学院向部分学生提供更多指导。&lt;/p&gt;
+&lt;p&gt;对高考研究，这篇文章提出了一个有用的追问：考生进了哪一层大学之后，实际能得到什么教学和专业机会？只统计名校录取率，可能漏掉入学后的资源分配。至于中国应该怎样调整拨款、辅导或专业名额，还需本土证据。文章支持我们认真检验资源该给谁，并没有证明任何高分学生都不需要更多资源，或任何资源向低分学生转移都会更有效。&lt;/p&gt;&lt;h2&gt;研究笔记&lt;/h2&gt;&lt;h3&gt;高分学生为何也得到更多教学资源？——Bleemer 与 Rothstein（2026）研究笔记&lt;/h3&gt;
+&lt;p&gt;阅读日期：2026-12-25。文献：Zachary Bleemer 与 Jesse Rothstein，The Meritocratic Consensus and Stratification in Higher Education，Journal of Economic Perspectives，40(4)，3–30，DOI：10.1257/jep.20251487。&lt;/p&gt;
+&lt;p&gt;实读版本为作者主页提供的正式期刊PDF，共28页，另读原刊链接的21页在线附录。正文物理1–28页对应印刷3–30页；附录含封面，物理2–21页对应印刷1–20页。正文封面明确标有秋季号、卷期和页码；下载路径含Working-Papers不意味着文件仍是工作稿。配套附录封面仍标August 2026，分别登记版次。书目原有纸本登记日不改作在线首发日，NBER 35650不另计一次阅读。&lt;a href=&quot;https://www.aeaweb.org/articles?id=10.1257/jep.20251487&quot; rel=&quot;noopener noreferrer&quot;&gt;期刊页面&lt;/a&gt;、&lt;a href=&quot;https://zacharybleemer.com/wp-content/uploads/Working-Papers/Meritocracy_Paper.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;作者提供的正文&lt;/a&gt;、&lt;a href=&quot;https://assets.aeaweb.org/asset-server/files/25717.pdf&quot; rel=&quot;noopener noreferrer&quot;&gt;原刊附录&lt;/a&gt;。&lt;/p&gt;
+&lt;h4&gt;研究问题与文献位置&lt;/h4&gt;
+&lt;p&gt;作者所说的“择优共识”包含两步：按入学前学业表现把学生分到不同大学，再让成绩较高学生就读的大学拥有更多生均资源。第二步并不由第一步自动推出。即使接受按准备程度组织教学，也仍需问：追加一单位资源，给谁能产生更多学习或社会收益？&lt;/p&gt;
+&lt;p&gt;文章是院校长期趋势的整理与经济学文献评述，既有作者整合的描述数据，也有理论条件与对既有因果研究的评价。它没有一项统一的招生或拨款实验，也不提供全国学生的平均处理效果。与本项目此前读过的招生扶助、名校回报及教育横向分层文献衔接之处，是把“谁能进校”进一步推进到“入学后能获得什么资源”。&lt;/p&gt;
+&lt;h4&gt;数据、样本与关键定义&lt;/h4&gt;
+&lt;p&gt;作者连接教育双年报、College Blue Books、HEGIS、College Board院校调查、IPEDS及Chetty等整理的父母收入资料。分析单位主要是院校，覆盖时期和样本随图表变化，不能写成同一批学生的百年追踪。&lt;/p&gt;
+&lt;p&gt;正文表1把四年制院校分为常春藤、其余高分私校、州旗舰、其余公立R1、其他私校、其他公校和营利院校七类；“前50私校”按2019年SAT分项第25百分位之和至少1340定义，并非某份综合排行榜。R1沿用文中指定的历史分类。表内为按入学人数加权的均值，招生占比的分母是四年制院校的全日制首次入学新生，不是全部青年。除2017入学届的六年毕业率和1989–1991出生届的父母收入外，表1统计对应2019年。&lt;/p&gt;
+&lt;p&gt;“生均支出”的分母通常是全日制当量学生（FTE）：全日制学生加三分之一的非全日制学生，包含本科及研究生；跨校图表的权重通常采用首次入学新生数。1929年没有足够资料计算FTE，使用总人数，包括预科和研究生。不能把院校生均支出理解为每个本科生实际拿到的教学服务金额。美元按2025年价格调整。&lt;/p&gt;
+&lt;p&gt;“平均SAT”多由数学和阅读的第25、第75百分位构造，部分仅报告ACT的学校以跨校回归推算SAT，拟合度约0.8。它是准备程度的代理指标，既非全部学生的原始平均分，也非先天能力。1995年SAT重新定标及测试可选政策也限制跨年可比性。父母收入按出生届和学生最常就读院校匹配，共用税号的院校还存在合并分类限制。&lt;/p&gt;
+&lt;h4&gt;主要结果及数值核对&lt;/h4&gt;
+&lt;p&gt;&lt;strong&gt;校际资源差异很大，但不是个人收益差异。&lt;/strong&gt; 表1（印刷5页）的2019年生均教学支出，常春藤为68,800美元，州旗舰为22,000美元，其他公校为12,000美元；六年毕业率分别为96.1%、78.7%、54.6%。这些是不同生源、院校任务和投入共同形成的组均值。毕业率的巨大差异不能归因于教学支出，也不能作为换学校后的个人增益。图1的“行政”还包括图书馆和学生服务，不等于纯行政浪费；“教学”支出也可能含教师研究时间。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;较固定的生源排序伴随扩大过的资源差距。&lt;/strong&gt; 图4（印刷14页）把院校按1993年SAT固定排序，采用同时有相应信息的559所四年制院校，分八组，比较1969、1993、2019年的生均教学支出。作者概括：最高与最低成绩四分位院校的支出比，1969年略高于2倍，1993年约2.5倍，2019年约3倍。所谓“高200%”是约为3倍，不是2倍，也不是教育效果提高200%。公私立分组中均有扩大，私立更明显（A-9）。这些结果没有报告可供我们使用的统一因果置信区间。&lt;/p&gt;
+&lt;p&gt;表2（印刷10页）提供另一种统计：公立大学生均教学支出的变异系数由1969年的30%升至1996年的55%，2019年为49%；同州旗舰相对非旗舰的支出差距由35%升至2008年的54%，2019年为50%。变异系数是标准差除均值，49%不是49%的学校。表中的旗舰差距来自含州固定效应的对数回归，不能用全国两组均值简单相除重算；表2还采用5%缩尾，不能与表1直接拼数。&lt;/p&gt;
+&lt;p&gt;作者将生源按成绩的分层大致稳定追溯至1960年代；我们直接核到的A-7用666校展示的是1985、1993、2019年的排序，支持较近时期的稳定性，不能把它说成1960年代已有逐年SAT实测。A-8对数支出的图注样本为157公校加384私校，共541校，与图4的559校不同；方向相近不等于完全同样本的复现。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;扩大不是一直延续到现在。&lt;/strong&gt; A-12（附录印刷14页）把支出对院校SAT的加权OLS关系逐年画出，固定1993年SAT、当期SAT和其他固定年份的处理均提示：关系在1980–2010年前后加强，此后趋平；具体转折随口径略变。附图覆盖至2020年代初，不能写成今天实时监测。A-13、A-14显示，面向低分院校学生的公共助学金增加，与这一变化相伴；不是所有政府给大学的整块拨款都变得更向低分院校倾斜。这仍是收入构成的描述与作者解释，没有识别某项助学金改革的净因果贡献。&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;校际变化趋缓并不排除校内分层。&lt;/strong&gt; 正文印刷24页转引的研究显示，公立R1院校计算机专业按学业准备限制准入的比例，2010–2024年由10%升至40%；另有荣誉学院向一部分学生提供小班和额外指导。这些是不同研究及制度资料，本文没有估出它们共同造成的收入差距，更不能把专业限制与荣誉学院当作一种处理。&lt;/p&gt;
+&lt;h4&gt;三项效率理由，各缺什么证据&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;理由&lt;/th&gt;&lt;th&gt;成立所需条件&lt;/th&gt;&lt;th&gt;作者的证据评价与我们的界限&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;准备程度与资源互补&lt;/td&gt;&lt;td&gt;学业准备越充分，追加资源的边际产出越大&lt;/td&gt;&lt;td&gt;有合理机制，但更高层次大学的回报未普遍随入学成绩提高；院校回报又同时包含同伴、专业及声誉，尚未单独识别资源互补&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;社会收益凸性&lt;/td&gt;&lt;td&gt;顶尖人才增加一点人力资本，社会价值格外高&lt;/td&gt;&lt;td&gt;考试分数与专利的关联不足以证明大学投入创造的社会收益呈凸性；家庭与个人差异仍可能解释关联&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;激励中学努力&lt;/td&gt;&lt;td&gt;未来高资源席位激励考前投入，其收益足以抵补大学阶段配置损失&lt;/td&gt;&lt;td&gt;理论上可能，文章认为效应量证据很少；不能只凭竞争激烈就认定净社会收益为正&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;
+&lt;p&gt;正文印刷21–22页评述的准实验及项目研究，有的提示准备较弱但具备就读条件的学生，从较好院校或支持服务获得的收益不少。作者也列出相反结论，并承认支持项目缺少同等资源用于高分学生的直接比较。这些证据可质疑“效率必然要求资源向高分者集中”，不足以证明任何学生、任何资源都更适合反向配置。K–12研究和在线课程研究也不能无条件代表大学全部教学技术。&lt;/p&gt;
+&lt;p&gt;本文不存在一个可报告的ITT或参与者效果；各项引用研究的样本、比较组和识别条件不能汇成一个统一百分比。招生的预测有效性、某校毕业生收入水平，以及学校提供的边际增值，是三个不同问题。&lt;/p&gt;
+&lt;h4&gt;作者结论、我们的判断与局限&lt;/h4&gt;
+&lt;p&gt;作者认为，现有证据不足以在效率上为当前资源格局提供有力辩护，一些证据支持在现有边际上把资源移向准备较弱学生所在院校。我们的判断是：文章最有用的贡献是拆开招生规则与资源分配，并把常被默认的效率理由变成可检验命题。它没有给出最优拨款比例，也没有证明择优录取本身应被全面取消。&lt;/p&gt;
+&lt;p&gt;历史财务分类变化、缺失学校、ACT推算、缩尾和权重都会影响比较。正式正文与8月附录仍有图注口径疑点：A-1标题和主体是非医院收入，其注释却把与表2的变量替换方向写反，脚注也沿用log expenditures措辞；本次保留这一冲突，不用它补算教学支出效果。附录B把男女生占比斜率差解释为可能的男性录取偏好，BB-1报告差0.091个百分点/年、近似标准误0.055、p=0.10；这是依赖旗舰院校作参照的推测，不能称为已识别的性别政策效应。&lt;/p&gt;
+&lt;p&gt;本次未运行&lt;a href=&quot;https://doi.org/10.3886/E259616V1&quot; rel=&quot;noopener noreferrer&quot;&gt;数据和代码包&lt;/a&gt;，未逐一重读全部被引研究，也没有重新估计图线。美国院校财政、研究生与科研任务、专业进入规则均与中国不同，本文不能直接推定高考提高一分会带来多少资源或工资。&lt;/p&gt;
+&lt;h4&gt;对本项目的启发&lt;/h4&gt;
+&lt;p&gt;后续可把分数与去向研究扩展为“家庭条件—考前表现—学校及专业去向—实际获得资源—学习结果”的链条。先区分生源差异、院校总支出和学生真正使用的资源；再找拨款或支持项目的外生变化，分别估计不同准备程度学生的边际收益。同时追踪校内专业准入和辅导机会，避免只看大学层级。这些是待检验的研究设计，不是本文已经验证的中国政策结论。&lt;/p&gt;
+&lt;h4&gt;证据定位&lt;/h4&gt;
+&lt;div class=&quot;reader-table&quot; tabindex=&quot;0&quot; role=&quot;region&quot; aria-label=&quot;研究结果表，可左右滚动&quot;&gt;&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;论断&lt;/th&gt;&lt;th&gt;正文印刷页／物理页或附录位置&lt;/th&gt;&lt;th&gt;证据性质&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;七类院校、支出及毕业率&lt;/td&gt;&lt;td&gt;5–6／3–4，表1、图1&lt;/td&gt;&lt;td&gt;加权描述，分母与年份分开&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;家庭收入构成&lt;/td&gt;&lt;td&gt;8／6，图2；附录1–3&lt;/td&gt;&lt;td&gt;1980–1982出生届，不能与表1收入届合并&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;历史支出离散与旗舰差距&lt;/td&gt;&lt;td&gt;9–10／7–8，表2&lt;/td&gt;&lt;td&gt;缩尾统计、同州对数回归&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;固定排序的资源差距扩大&lt;/td&gt;&lt;td&gt;13–15／11–13，图4；A-7至A-11&lt;/td&gt;&lt;td&gt;院校面板描述，样本随图变化&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;非学业招生例外&lt;/td&gt;&lt;td&gt;16–19／14–17&lt;/td&gt;&lt;td&gt;文献综合；总体作用有限不等于个体或各校影响小&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;三项效率理由与证据&lt;/td&gt;&lt;td&gt;19–22／17–20&lt;/td&gt;&lt;td&gt;理论条件、异质研究评述&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;近年趋平及助学金构成&lt;/td&gt;&lt;td&gt;22–23／20–21；A-12至A-14&lt;/td&gt;&lt;td&gt;逐年OLS与收入构成，无净政策效果&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;校内专业及荣誉学院&lt;/td&gt;&lt;td&gt;24–25／22–23&lt;/td&gt;&lt;td&gt;引用他项研究及制度演变&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;数据定义、性别及图注边界&lt;/td&gt;&lt;td&gt;附录1–4、10–11、14–19&lt;/td&gt;&lt;td&gt;代理指标、样本差别与源内疑点&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;</content:encoded>
+</item>
 <item>
 <title>晚清捐官、政治取向与辛亥革命</title>
 <link>https://zengyanxzy-art.github.io/gaokao-economics/#read-yan-wei-2017-sale-of-offices</link>
